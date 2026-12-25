@@ -3,6 +3,12 @@
 [![License: MIT](https://img.shields.io/github/license/wantorieta15/predicted-stocks-week01-akun1)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/wantorieta15/predicted-stocks-week01-akun1)](https://github.com/wantorieta15/predicted-stocks-week01-akun1/commits)
 [![Repo size](https://img.shields.io/github/repo-size/wantorieta15/predicted-stocks-week01-akun1)](https://github.com/wantorieta15/predicted-stocks-week01-akun1)
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/wantorieta15/predicted-stocks-week01-akun1/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/wantorieta15/predicted-stocks-week01-akun1/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
+Bounty: [predicted-stocks-week-01 di make.fun](https://make.fun/bounty/predicted-stocks-week-01)
+
 
 Entri make.fun **predicted-stocks-week-01** ($100, top 25 dibayar): bot
 US equities live di paper market predicted.gg, agent

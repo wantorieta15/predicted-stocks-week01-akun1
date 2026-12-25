@@ -204,7 +204,10 @@ def cycle(api: Predicted, commit8: str, state: dict, now_et: datetime) -> dict:
                     today == LAST_DAY, missing_count=len(missing))
     if state["halted_forever"]:
         action = "sell_all" if positions else "hold"
-    print(f"[{now_et.isoformat()}] equity={equity:.2f} day_pnl={day_pnl:+.4%} "
+    cash = float(account.get("cash") or 0)
+    fees = float(account.get("fees_total") or 0)
+    print(f"[{now_et.isoformat()}] equity={equity:.2f} cash={cash:.2f} "
+          f"fees={fees:.2f} day_pnl={day_pnl:+.4%} "
           f"dd={drawdown:.4%} pos={len(positions)} "
           f"missing={','.join(missing) or '-'} -> {action}", flush=True)
 
